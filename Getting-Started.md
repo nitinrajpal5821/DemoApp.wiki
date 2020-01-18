@@ -1,5 +1,5 @@
 Google News is a news aggregator app developed by Google. It presents a continuous, customizable flow of articles organized from thousands of publishers and magazines. Google News is available as an app on Android, iOS, and the Web.
-
+![Google Logo](https://github.com/nitinrajpal5821/DemoApp/blob/master/google-new-logo-1030x541.jpg)
 Google released a beta version in September 2002 and the official app in January 2006.[1] The initial idea was developed by Krishna Bharat.[2][3]
 
 As of 2013, Google News was watching more than 50,000[4] news sources worldwide. Versions for more than 60 regions in 28 languages were available in March 2012. As of September 2015, service is offered in the following 35 languages: Arabic, Bengali, Bulgarian, Cantonese, Chinese, Czech, Dutch, English, French, German, Greek, Hebrew, Hindi, Hungarian, Italian, Indonesian, Japanese, Kannada, Korean, Latvian, Lithuanian, Malayalam, Norwegian, Polish, Portuguese, Romanian, Russian, Serbian, Spanish, Swedish, Tamil, Telugu, Thai, Turkish, Ukrainian and Vietnamese.[5]
