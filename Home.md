@@ -7,7 +7,7 @@ Documentation
 notifications
 Teams(RBAC)
 Gists, Integrations
-
+![Follow on Instagram](https://github.com/nitinrajpal5821/DemoApp/blob/master/_nitin_rajpal_nametag.png)
 GitHub: working directory, staging, git repo and GitHub repo
 
 config file change:
